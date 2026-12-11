@@ -241,17 +241,17 @@
   },
   "content": {
     "avatars": {
-      "shape": "circle",
-      "decorations": "show"
+      "shape": "square",
+      "decorations": "keep"
     },
     "names": {
       "colours": "clamp",
       "styles": "theme",
-      "nameplates": "show"
+      "nameplates": "keep"
     },
     "profiles": {
       "themes": "theme",
-      "effects": "show"
+      "effects": "keep"
     },
     "embeds": "theme",
     "activity": "theme"
