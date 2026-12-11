@@ -15,7 +15,7 @@
   "shape": {
     "outline_width": 1,
     "button": {
-      "radius": 8,
+      "radius": 0,
       "border": 1,
       "border_colour": "#B9C3D3",
       "shadow": {
@@ -26,12 +26,12 @@
       }
     },
     "field": {
-      "radius": 8,
+      "radius": 0,
       "border": 1,
       "border_colour": "#B9C3D3"
     },
     "composer": {
-      "radius": 12,
+      "radius": 0,
       "border": 1,
       "border_colour": "#4F6FB5",
       "shadow": {
@@ -42,7 +42,7 @@
       }
     },
     "card": {
-      "radius": 12,
+      "radius": 0,
       "border": 1,
       "border_colour": "#B9C3D3",
       "shadow": {
@@ -53,7 +53,7 @@
       }
     },
     "menu": {
-      "radius": 10,
+      "radius": 0,
       "border": 1,
       "border_colour": "#B9C3D3",
       "shadow": {
@@ -64,7 +64,7 @@
       }
     },
     "dialog": {
-      "radius": 14,
+      "radius": 0,
       "border": 1,
       "border_colour": "#4F6FB5",
       "shadow": {
@@ -75,43 +75,43 @@
       }
     },
     "tooltip": {
-      "radius": 6,
+      "radius": 0,
       "border": 1,
       "border_colour": "#2C6E9B"
     },
     "chip": {
-      "radius": 999,
+      "radius": 0,
       "border": 1,
       "border_colour": "#4F6FB5"
     },
     "avatar": {
-      "radius": 999
+      "radius": 0
     },
     "rail-icon": {
-      "radius": 14
+      "radius": 0
     },
     "code": {
-      "radius": 8,
+      "radius": 0,
       "border": 1,
       "border_colour": "#B9C3D3"
     },
     "embed": {
-      "radius": 10,
+      "radius": 0,
       "border": 1,
       "border_colour": "#2C6E9B"
     },
     "toggle": {
-      "radius": 999,
+      "radius": 0,
       "border": 1,
       "border_colour": "#B9C3D3"
     },
     "radii": {
-      "small": 6,
-      "medium": 10,
-      "large": 16
+      "small": 0,
+      "medium": 0,
+      "large": 0
     },
     "scrollbar": {
-      "radius": 999,
+      "radius": 0,
       "border": 0,
       "width": 6,
       "hover_width": 10
@@ -329,7 +329,7 @@
       "shape": {
         "outline_width": 1,
         "button": {
-          "radius": 8,
+          "radius": 0,
           "border": 1,
           "border_colour": "#2F3B4E",
           "shadow": {
@@ -340,12 +340,12 @@
           }
         },
         "field": {
-          "radius": 8,
+          "radius": 0,
           "border": 1,
           "border_colour": "#2F3B4E"
         },
         "composer": {
-          "radius": 12,
+          "radius": 0,
           "border": 1,
           "border_colour": "#7E98CF",
           "shadow": {
@@ -356,7 +356,7 @@
           }
         },
         "card": {
-          "radius": 12,
+          "radius": 0,
           "border": 1,
           "border_colour": "#2F3B4E",
           "shadow": {
@@ -367,7 +367,7 @@
           }
         },
         "menu": {
-          "radius": 10,
+          "radius": 0,
           "border": 1,
           "border_colour": "#2F3B4E",
           "shadow": {
@@ -378,7 +378,7 @@
           }
         },
         "dialog": {
-          "radius": 14,
+          "radius": 0,
           "border": 1,
           "border_colour": "#7E98CF",
           "shadow": {
@@ -389,43 +389,43 @@
           }
         },
         "tooltip": {
-          "radius": 6,
+          "radius": 0,
           "border": 1,
           "border_colour": "#9AD1E6"
         },
         "chip": {
-          "radius": 999,
+          "radius": 0,
           "border": 1,
           "border_colour": "#7E98CF"
         },
         "avatar": {
-          "radius": 999
+          "radius": 0
         },
         "rail-icon": {
-          "radius": 14
+          "radius": 0
         },
         "code": {
-          "radius": 8,
+          "radius": 0,
           "border": 1,
           "border_colour": "#2F3B4E"
         },
         "embed": {
-          "radius": 10,
+          "radius": 0,
           "border": 1,
           "border_colour": "#9AD1E6"
         },
         "toggle": {
-          "radius": 999,
+          "radius": 0,
           "border": 1,
           "border_colour": "#2F3B4E"
         },
         "radii": {
-          "small": 6,
-          "medium": 10,
-          "large": 16
+          "small": 0,
+          "medium": 0,
+          "large": 0
         },
         "scrollbar": {
-          "radius": 999,
+          "radius": 0,
           "border": 0,
           "width": 6,
           "hover_width": 10
