@@ -1,0 +1,259 @@
+{
+  "theme_api": 1,
+  "id": "io.github.yourname.gentoo-frost",
+  "name": "Gentoo Frost",
+  "version": "1.0.0",
+  "description": "A cold, snowy-night theme for a Gentoo desktop: slate-teal surfaces, frosted lavender-gray text, icy periwinkle accent and warm lamp-glow mentions.",
+  "authors": [
+    "You"
+  ],
+  "license": "CC0-1.0",
+  "layout": {
+    "messages": "flat",
+    "chat_max_width": 900
+  },
+  "shape": {
+    "outline_width": 1,
+    "button": {
+      "radius": 8,
+      "border": 1,
+      "border_colour": "#2F3B4E",
+      "shadow": {
+        "blur": 12,
+        "x": 0,
+        "y": 0,
+        "colour": "#7E98CF40"
+      }
+    },
+    "field": {
+      "radius": 8,
+      "border": 1,
+      "border_colour": "#2F3B4E"
+    },
+    "composer": {
+      "radius": 12,
+      "border": 1,
+      "border_colour": "#7E98CF",
+      "shadow": {
+        "blur": 18,
+        "x": 0,
+        "y": 0,
+        "colour": "#7E98CF33"
+      }
+    },
+    "card": {
+      "radius": 12,
+      "border": 1,
+      "border_colour": "#2F3B4E",
+      "shadow": {
+        "blur": 16,
+        "x": 0,
+        "y": 4,
+        "colour": "#00000066"
+      }
+    },
+    "menu": {
+      "radius": 10,
+      "border": 1,
+      "border_colour": "#2F3B4E",
+      "shadow": {
+        "blur": 20,
+        "x": 0,
+        "y": 6,
+        "colour": "#00000080"
+      }
+    },
+    "dialog": {
+      "radius": 14,
+      "border": 1,
+      "border_colour": "#7E98CF",
+      "shadow": {
+        "blur": 30,
+        "x": 0,
+        "y": 8,
+        "colour": "#7E98CF40"
+      }
+    },
+    "tooltip": {
+      "radius": 6,
+      "border": 1,
+      "border_colour": "#9AD1E6"
+    },
+    "chip": {
+      "radius": 999,
+      "border": 1,
+      "border_colour": "#7E98CF"
+    },
+    "avatar": {
+      "radius": 999
+    },
+    "rail-icon": {
+      "radius": 14
+    },
+    "code": {
+      "radius": 8,
+      "border": 1,
+      "border_colour": "#2F3B4E"
+    },
+    "embed": {
+      "radius": 10,
+      "border": 1,
+      "border_colour": "#9AD1E6"
+    },
+    "toggle": {
+      "radius": 999,
+      "border": 1,
+      "border_colour": "#2F3B4E"
+    },
+    "radii": {
+      "small": 6,
+      "medium": 10,
+      "large": 16
+    },
+    "scrollbar": {
+      "radius": 999,
+      "border": 0,
+      "width": 6,
+      "hover_width": 10
+    }
+  },
+  "type": {
+    "body": {
+      "size": 15,
+      "weight": 400
+    },
+    "headings": {
+      "size": 18,
+      "weight": 700,
+      "header_size": 22,
+      "title_size": 30,
+      "letter_spacing": 0
+    },
+    "names": {
+      "size": 15,
+      "weight": 600
+    },
+    "code": {
+      "size": 14
+    },
+    "labels": {
+      "size": 12,
+      "letter_spacing": 1
+    }
+  },
+  "spacing": {
+    "message_gap": 2,
+    "message_group_gap": 16,
+    "channel_row_height": 32,
+    "member_row_height": 44,
+    "avatar_size": 40,
+    "chat_padding": 20,
+    "sidebar_width": 260,
+    "members_width": 240
+  },
+  "motion": {
+    "quick": 90,
+    "popup": 180,
+    "curve": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+    "hover": "lift",
+    "press": "sink",
+    "open": "pop",
+    "close": "reverse",
+    "hover_in": 80,
+    "hover_out": 140
+  },
+  "art": {
+    "overlays": [
+      {
+        "kind": "vignette",
+        "opacity": 0.25,
+        "colour": "#000000"
+      }
+    ],
+    "transition": {
+      "kind": "dissolve",
+      "duration": 250
+    }
+  },
+  "colours": {
+    "rail": "#0B1016",
+    "sidebar": "#111821",
+    "panel": "#151D28",
+    "account": "#0E141C",
+    "chat": "#0F151D",
+    "members": "#111821",
+    "stage": "#0A0F15",
+    "raised": "#1B2431",
+    "field": "#151D28",
+    "sunken": "#0B1016",
+    "hover": "#7E98CF20",
+    "active": "#7E98CF3E",
+    "row-hover": "#FFFFFF0D",
+    "row-selected": "#7E98CF4D",
+    "line": "#2F3B4E",
+    "edge": "#000000",
+    "outline": "#2F3B4E",
+    "outline-chat": "#2F3B4E",
+    "outline-field": "#2F3B4E",
+    "text": "#E3E8F2",
+    "secondary": "#BCC5D6",
+    "muted": "#8E99AD",
+    "faint": "#5F6B80",
+    "accent": "#7E98CF",
+    "accent-hover": "#9BB2E2",
+    "on-accent": "#0B1016",
+    "accent-soft": "#7E98CF33",
+    "accent-text": "#A9BDEA",
+    "live": "#6FD6A0",
+    "loud": "#F2706F",
+    "link": "#9AD1E6",
+    "button-default": "#1B2431",
+    "button-default-hover": "#7E98CF26",
+    "overlay": "#E3E8F2",
+    "shimmer": "#FFFFFF14",
+    "reply-spine": "#7E98CF",
+    "tooltip": "#222C3B",
+    "on-tooltip": "#E3E8F2",
+    "avatar": "#2F3B4E",
+    "selection": "#7E98CF66",
+    "focus-ring": "#9AD1E6",
+    "scrollbar": "#7E98CF99",
+    "scrollbar-track": "#FFFFFF0A",
+    "scrim": "#000000B8",
+    "menu": "#151D28",
+    "menu-line": "#2F3B4E",
+    "composer": "#151D28",
+    "placeholder": "#5F6B80",
+    "mentioned": "#FFD58A1C",
+    "mentioned-hover": "#FFD58A2C",
+    "composer-focus": "#9BB2E2",
+    "pill": "#E3E8F2",
+    "toggle-off": "#1B2431",
+    "knob-off": "#8E99AD",
+    "code": "#0B1016",
+    "embed": "#151D28",
+    "app-badge": "#7E98CF",
+    "actions": "#222C3B",
+    "actions-hover": "#7E98CF",
+    "card-button": "#1B2431",
+    "card-button-hover": "#2B374A",
+    "card-button-icon": "#E3E8F2"
+  },
+  "content": {
+    "avatars": {
+      "shape": "circle",
+      "decorations": "show"
+    },
+    "names": {
+      "colours": "clamp",
+      "styles": "theme",
+      "nameplates": "show"
+    },
+    "profiles": {
+      "themes": "theme",
+      "effects": "show"
+    },
+    "embeds": "theme",
+    "activity": "theme"
+  }
+}
